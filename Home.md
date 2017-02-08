@@ -15,9 +15,9 @@ However, the model training process can be very computational expensive and long
 
 AccurateML is implemented in Scala and it current supports three popular machine learning applications on Spark:
 
-1. Neural network based non-linear regression [[source](http://www.nodalpoint.com/nonlinear-regression-using-spark-part-1-nonlinear-models/)];
-2. sequential minimal optimization (SMO) based support vector machine (SVM) classifier;
-3. k-means clustering [[source](http://spark.apache.org/docs/latest/ml-clustering.html#k-means)].
+1. Neural network based non-linear regression [[source](http://www.nodalpoint.com/nonlinear-regression-using-spark-part-1-nonlinear-models/)]
+2. sequential minimal optimization (SMO) based support vector machine (SVM) classifier
+3. k-means clustering [[source](http://spark.apache.org/docs/latest/ml-clustering.html#k-means)]
 
 ## Download AccurateML
 **Project** [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/AccurateML.tar)]
