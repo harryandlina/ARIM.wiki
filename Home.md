@@ -4,14 +4,13 @@
 Add an example and an image
 
 ## Download AccurateML
-* Project
-* Running scripts
-* Datasets： download links + sources
+**Project**
 
-1.  Regression dataset:  
-[Training set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/GHG.train_.tar.gz)
-
+**Datasets**
+1.  Regression dataset:  [Training set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/GHG.train_.tar.gz)
 [Test set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/GHG.test_.tar.gz)
+2.  SVM dataset
+3.  k-means dataset
 
 ## Using AccurateML
 **Setting up Spark**: https://github.com/harryandlina/AccurateML/wiki/Setting-up-Spark
