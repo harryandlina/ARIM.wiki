@@ -1,5 +1,5 @@
 # AccurateML
-#### # Accurate and Fast Machine Learning on Spark
+## Accurate and Fast Machine Learning on Spark
 ## Overview 
 Example and image
 
