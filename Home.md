@@ -9,6 +9,16 @@
 ## Using AccurateML
 **Setting up Spark**: https://github.com/harryandlina/AccurateML/wiki/Setting-up-Spark
 
+## License
+AccurateML is available for researchers interested in machine learning on Spark. The project is open-source under the Apache License, Version 2.0. Please use all files in compliance with the License. Software developed externally (not by AccurateML group)
+
+* Spark: http://spark.incubator.apache.org/
+* Hadoop: http://www.apache.org/licenses/LICENSE-2.0
+* Scala: http://www.scala-lang.org/download/2.9.3.html
+* MLLib: http://spark.apache.org/mllib/
+* LibSVM: http://www.csie.ntu.edu.tw/~cjlin/libsvm/
+* UCI machine learning repository: https://archive.ics.uci.edu/ml/datasets.html
+
 ## Acknowledgements
 We thank the our industry partners including Costas Voglis at Nodalpoint LTD, Greece, and experts at Huawei Technologies Co. LTD, China for their support and comments on the AccurateML.
 
