@@ -5,6 +5,7 @@
 ## Download AccurateML
 
 ## Using AccurateML
+Setting up Spark: https://github.com/harryandlina/AccurateML/wiki/Setting-up-Spark
 
 ## Acknowledgements
 We thank the our industry partners Costas Voglis at Nodalpoint LTD, Athens, Greece, and experts at Huawei Technologies Co. Ltd., China for their support and comments on the AccurateML.
