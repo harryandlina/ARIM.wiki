@@ -1,5 +1,5 @@
 # AccurateML
-## Fast and Accurate Iterative-convergent Machine Learning on Spark
+## Fast and Accurate Iterative-convergent ML on Spark
 ## Overview 
 In the era of Big Data, fast and accurate machine learning tasks are needed is necessary in many practical scenarios:
 
