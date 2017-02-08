@@ -12,8 +12,9 @@ Example and image
 **Datasets**
 
 1.  Regression dataset: _Greenhouse Gas Observing (GHG) Network Data Set_ [[Source](https://archive.ics.uci.edu/ml/datasets/Greenhouse+Gas+Observing+Network)], [[File: Training set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/GHG.train_.tar.gz)], [[File: Test set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/GHG.test_.tar.gz)]
-2.  SVM dataset: _Reuters Corpus, Volume 1 Data Set_[[Source](http://trec.nist.gov/data/reuters/reuters.html)], [[File: Training set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/rcv1.train_.tar.gz)], [[File: Test set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/rcv1.test_.tar.gz)]
-3.  k-means dataset
+2.  SVM dataset: _Reuters Corpus Volume 1 (rcv1) Data Set_ [[Source](http://trec.nist.gov/data/reuters/reuters.html)], [[File: Training set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/rcv1.train_.tar.gz)], [[File: Test set](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/rcv1.test_.tar.gz)]
+3.  k-means dataset (Dense): _Daily and Sports Activities (DSA) Data Set_ [[Source](https://archive.ics.uci.edu/ml/datasets/Daily+and+Sports+Activities)], [[File](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/DSA.tar.gz)]
+4.  k-means dataset (Sparse):
 
 ## Using AccurateML
 **Setting up Spark**: https://github.com/harryandlina/AccurateML/wiki/Setting-up-Spark
