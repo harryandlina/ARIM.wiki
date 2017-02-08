@@ -1,13 +1,14 @@
 # AccurateML
 ## Accurate and Fast Machine Learning on Spark
 ## Overview 
-Example and image
+The following Figure shows an example of applying AccurateML with two components. In _similarity-preserving data aggregation component_, step 1 transforms a $6\times 5$ input data into a $6\times 1$ reduced data set; step 2 divides the six data points into two parts; and step 3 generates two aggregated data points $ad^{(1)}$ and $ad^{(2)}$. In \emph{accuracy-aware approximate process}, part 1 and 2 are ranked according to the correlations of $ad^{(1)}$ and $ad^{(2)}$. Suppose part 2 is ranked first, the original data points in this part ($d^{(4)}$ to $d^{(6)}$) are processed because they are expected to have higher correlations to result accuracy.
+
 ![An example process of using AccurateML](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/ExampleAccurateML.jpg)
 
 ## Download AccurateML
 **Project**
 
-1. Executable jar file
+1. [Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/AccurateML.tar)
 2. The whole project
 
 **Datasets**
