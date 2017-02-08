@@ -2,6 +2,7 @@
 ## Accurate and Fast Machine Learning on Spark
 ## Overview 
 Example and image
+![An example process of using AccurateML](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/ExampleProcessOfAccurateML.jpg)
 
 ## Download AccurateML
 **Project**
