@@ -4,7 +4,8 @@
 
 ## Download AccurateML
 * Project
-* Dataset
+* Datasets
+
 ## Using AccurateML
 **Setting up Spark**: https://github.com/harryandlina/AccurateML/wiki/Setting-up-Spark
 
