@@ -39,7 +39,7 @@ Java JDK: version 1.8 or later
 Scala: version 2.11.7 or later   
 Hadoop: version 2.7.3 
 2. Download Spark 
-Download [spark-2.0.0-bin-hadoop2.7.tar](/)
+Download [[spark-2.0.0-bin-hadoop2.7.tar](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/spark-2.0.0-bin-hadoop2.7.tar)](/)
 3. Configure Spark Decompress the Spark package. $ tar spark-2.0.0-bin-hadoop2.7.tar 
 Edit the configuration file:   
 In ./conf/spark-env.sh , Add:  
@@ -52,6 +52,6 @@ export PATH = $PATH:$SPARK_HOME/bin
   
 ## 3 Setting up Redis
 1. Download Redis
-Download [redis-3.2.3](/)  
+Download [[redis-3.2.3](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/redis.tar.gz)](/)  
 2. Startup Redis  
 `$ ./src/redis-server `
