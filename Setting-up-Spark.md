@@ -17,11 +17,11 @@ export JAVA_HOME=/path/to/java_home
 ` <configuration> <property> <name>fs.default.name</name> <value>hdfs://master_node_hostname:9100</value></property>`
 `<property> <name>fs.defaultFS</name><value>hdfs://localhost:9000</value></property> </configuration>`  
 In hdfs-site.xml:, Add:  
- `<configuration> <property> <name>dfs.namenode.name.dir</name><value>/path/to/store/metadata</value><description></description></property> <property> <name>dfs.datanode.data.dir</name><value>/path/to/store/hdfs_data</value><description></description> </property> <property> <name>dfs.replication</name><value>replication_num</value> </property> </configuration>`
-4. Start Hadoop
-* Format the HDFS:   
-`$ ./bin/hdfs namenode -format`
-* Start Hadoop:    
+ `<configuration> <property> <name>dfs.namenode.name.dir</name><value>/path/to/store/metadata</value><description></description></property> <property> <name>dfs.datanode.data.dir</name><value>/path/to/store/hdfs_data</value><description></description> </property> <property> <name>dfs.replication</name><value>replication_num</value> </property> </configuration>`  
+4. Start Hadoop  
+Format the HDFS:   
+`$ ./bin/hdfs namenode -format`  
+Start Hadoop:    
 `$ ./sbin/start-all.sh `
 5. Make sure Hadoop is running  
 `$ jps `  
