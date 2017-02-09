@@ -5,7 +5,7 @@ Installation and Configuration of Software
 Java JDK: version 1.8 or later  
  Hadoop: we recommend version 2.7.3, which was used and tested in our environment. 
 2. Download Hadoop 
-Download [hadoop-2.7.3.tar.gz](／)
+Download [[hadoop-2.7.3.tar.gz](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/hadoop-2.7.3.tar.gz)](／)
 3. Configure Hadoop 
 Decompress the Hadoop package.   
 `$ tar -zxvf hadoop-2.7.3.tar.gz`   
