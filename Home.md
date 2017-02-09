@@ -45,7 +45,7 @@ AccurateML is available for researchers interested in machine learning on Spark.
 * UCI machine learning repository: https://archive.ics.uci.edu/ml/datasets.html
 
 ## Acknowledgements
-We thank the our industry partners including Costas Voglis at Nodalpoint LTD, Greece, and experts at Huawei Technologies Co. LTD, China for their support and comments on the AccurateML.
+We thank the our industry collaborator [Costas Voglis](https://scholar.google.com/citations?user=a9W0EPUAAAAJ&hl=en&oi=ao), data scientist at [Nodalpoint LTD](http://www.nodalpoint.com/), Greece; and partners, the system experts at Huawei Technologies Co. LTD, China for their support and comments on the AccurateML.
 
 We also thank all the members (Fan Zhang, Yishun Dou, Fengming Ge, Siguang Huang, Zan Zong, and Jianfeng Zhan) at ICT, Chinese Academy of Sciences for contributing the improvements.
 
