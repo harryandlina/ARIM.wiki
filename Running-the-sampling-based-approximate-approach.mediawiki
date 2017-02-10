@@ -1,11 +1,8 @@
 == Run the sampling based approximate approach ==
 === Regression ===
 ==== Step 1. Required Software Stacks ====
-Hadoop
+Hadoop, Spark, Redis
 
-Spark
-
-Redis
 ==== Step 2. Get the software package ====
 Download the AccurateML software package from [[wiki]]
 
