@@ -1,0 +1,52 @@
+== Run the sampling based approximate approach ==
+=== Regression ===
+==== Step 1. Required Software Stacks ====
+Hadoop
+
+Spark
+
+Redis
+==== Step 2. Get the software package ====
+Download the AccurateML software package from [[wiki]]
+
+Decompress the package
+<pre>  $ tar -xvf AccurateML.tar
+</pre>
+
+==== Step 3. Download the running script ====
+Download the script from https://github.com/harryandlina/AccurateML/blob/master/scripts/regression/GHG/Sampling.sh
+
+==== Step 4. Download the input data sets====
+Download the input data sets, e.g. download the Greenhouse Gas Observing (GHG) Network Data Set from [[wiki]]
+
+Upload the training and test sets into HDFS, e.g. <code>hdfs:/GHG.test</code> and <code>hdfs:/GHG.train</code> 
+
+==== Step 5. Run the workload ====
+<pre>  ./Sampling.sh</pre>
+
+==== The configurable parameters in running====
+The configurable parameters for the regression applications are as follow:
+
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|'''Property Name'''
+|'''Default value'''
+|'''Meaning'''
+|- 
+| initW
+| -1
+| initial weight value. if set to be -1, initial weights will be read from “wPath”
+|-
+| step
+| 0.001
+| Step size of thr training algorithm
+|-
+| numFeature
+| 52532
+| The data dimensional of the input data
+|-
+| hiddenN
+| 5
+| The number of hidden nodes in the single layer neural network
+|-
+|}
