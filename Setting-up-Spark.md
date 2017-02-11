@@ -1,36 +1,45 @@
 # Setting up Spark
 Installation and Configuration of Software 
 ## 1 Setting up Hadoop 
-1. Prerequisites   
+### Prerequisites   
 Java JDK: version 1.8 or later  
  Hadoop: we recommend version 2.7.3, which was used and tested in our environment. 
-2. Download Hadoop 
+### Download Hadoop 
 Download [[hadoop-2.7.3.tar.gz](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/hadoop-2.7.3.tar.gz)](／)
-3. Configure Hadoop 
-Decompress the Hadoop package.   
+### Configure Hadoop 
+1. Decompress the Hadoop package.   
 `$ tar -zxvf hadoop-2.7.3.tar.gz`   
-Edit the configuration file:   
+
+2. Edit the configuration file:   
 `$ cd hadoop-1.2.1/conf`  
-In hadoop-env.sh, Add:   
+
+3. In hadoop-env.sh, Add:   
 export JAVA_HOME=/path/to/java_home  
- In core-site.xml:, Add:  
+
+4.  In core-site.xml:, Add:  
 ` <configuration> <property> <name>fs.default.name</name> <value>hdfs://master_node_hostname:9100</value></property>`
 `<property> <name>fs.defaultFS</name><value>hdfs://localhost:9000</value></property> </configuration>`  
 In hdfs-site.xml:, Add:  
  `<configuration> <property> <name>dfs.namenode.name.dir</name><value>/path/to/store/metadata</value><description></description></property> <property> <name>dfs.datanode.data.dir</name><value>/path/to/store/hdfs_data</value><description></description> </property> <property> <name>dfs.replication</name><value>replication_num</value> </property> </configuration>`  
-4. Start Hadoop  
-Format the HDFS:   
+
+### Start Hadoop  
+1. Format the HDFS:   
 `$ ./bin/hdfs namenode -format`  
-Start Hadoop:    
+
+3. Start Hadoop:    
 `$ ./sbin/start-all.sh `
-5. Make sure Hadoop is running  
+
+## Make sure Hadoop is running  
 `$ jps `  
-you will see SecondaryNameNode,Namenode and DataNode are running 
-6. Add Hadoop path to /etc/profile    
+
+Note: You will see SecondaryNameNode, Namenode and DataNode are running 
+
+## Add Hadoop path to /etc/profile    
 In /etc/profile, Add:    
 export HADOOP_HOME=your_hadoop_home_path    
 `$ source /etc/profile `   
-7. Stop Hadoop     
+
+## Stop Hadoop     
 `$ ./sbin/stop-all.sh` 
 
 ## 2 Setting up Spark
