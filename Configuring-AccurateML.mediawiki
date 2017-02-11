@@ -1,10 +1,4 @@
-This page first explains the general parameters for Spark and ML applications, and then introduces the specific parameters for the three ML applications: Regression, SVM, and k-means. For each application, the three approaches are provided:
-
-1. The sampling based approximate approach 
-
-2. The approach based on ranking all the original data points according to their correlations to model accuracy 
-
-3. The AccurateML approach
+This page first explains the general parameters for Spark and ML applications, and then introduces the specific parameters for the AccurateML approach and ML applications.
 
 == Spark Settings==
 {| border="1" cellpadding="20" cellspacing="0"
@@ -37,7 +31,11 @@ This page first explains the general parameters for Spark and ML applications, a
 |'''Parameter Name'''
 |'''Default value'''
 |'''Meaning'''
-|- 
+|-
+| doGradient
+| "false" 
+| Use the sampling-based approximate approach ("false") or the approach based on ranking all the original data points according to their correlations to model accuracy ("true") 
+|-
 | initW
 | -1
 | initial weight value. if set to be -1, initial weights will be read from “wPath”
@@ -68,7 +66,7 @@ This page first explains the general parameters for Spark and ML applications, a
 |-
 |}
 
-== Input data aggregation using AccurateML==
+== Input Data Aggregation in AccurateML==
 
 {| border="1" cellpadding="20" cellspacing="0"
 |-
@@ -90,8 +88,7 @@ This page first explains the general parameters for Spark and ML applications, a
 |-
 |}
 
-== Regression ==
-=== All the three approaches ===
+== Regression == 
 
 {| border="1" cellpadding="20" cellspacing="0"
 |-
@@ -117,14 +114,4 @@ This page first explains the general parameters for Spark and ML applications, a
 |- 
 |}
 
-=== The AccurateML approach ===
-
-== SVM ==
-=== All the three approaches ===
-
-=== The AccurateML approach ===
-
-== k-means ==
-=== All the three approaches ===
-
-=== The AccurateML approach ===
+== k-means == 
