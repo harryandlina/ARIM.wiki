@@ -32,7 +32,7 @@ AccurateML is implemented in Scala and it current supports three popular machine
 4.  k-means dataset (Sparse): _Enron Data Set_ [[Source](http://archive.ics.uci.edu/ml/datasets/Bag+of+Words)], [[File](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/Enron.tar.gz)]
 
 ## Using AccurateML
-[Setting up Spark](https://github.com/harryandlina/AccurateML/wiki/Setting-up-Spark)
+[Running the ML applications using AccurateML](https://github.com/harryandlina/AccurateML/wiki/Running-the-ML-applications-using-AccurateML)
 
 [Running the sampling-based approximate approach](https://github.com/harryandlina/AccurateML/wiki/Running-the-sampling-based-approximate-approach)
 
