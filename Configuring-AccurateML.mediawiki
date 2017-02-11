@@ -115,3 +115,19 @@ This page first explains the general parameters for Spark and ML applications, a
 |}
 
 == k-means == 
+
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|'''Parameter Name'''
+|'''Default value'''
+|'''Meaning'''
+|- 
+| k
+| 50
+| The number of clusters
+|-
+| centerPath
+| "DSA/part-00000"
+| The path of the initial k cluster centers.
+|- 
+|}
