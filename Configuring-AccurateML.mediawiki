@@ -68,6 +68,28 @@ This page first explains the general parameters for Spark and ML applications, a
 |-
 |}
 
+== Input data aggregation using AccurateML==
+
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|'''Parameter Name'''
+|'''Default value'''
+|'''Meaning'''
+|- 
+| itqitN
+| 20
+| The number of loops used for each feature in input data reduction using the incremental SVD
+|-
+| itqrN
+| 10
+| The percentage of feature values used to train each feature in the reduced data set
+|-
+| upBound
+| 100
+| The maximum number of original data points per aggregated data point
+|-
+|}
+
 == Regression ==
 === All the three approaches ===
 
@@ -88,6 +110,10 @@ This page first explains the general parameters for Spark and ML applications, a
 | hiddenN
 | 5
 | The number of hidden nodes in the single layer neural network
+|- 
+| isSparse
+| "false"
+| The data set is sparse ("true") or dense ("false")
 |- 
 |}
 
