@@ -1,7 +1,9 @@
 This page first explains the general parameters for Spark and ML applications, and then introduces the specific parameters for the three ML applications: Regression, SVM, and k-means. For each application, the three approaches are considered:
 
 1. The sampling based approximate approach 
+
 2. The approach based on ranking all the original data points according to their correlations to model accuracy 
+
 3. The AccurateML approach
 
 == Spark Settings==
@@ -11,17 +13,17 @@ This page first explains the general parameters for Spark and ML applications, a
 |'''Default value'''
 |'''Meaning'''
 |- 
-| initW
-| -1
-| initial weight value. if set to be -1, initial weights will be read from “wPath”
+| --master
+| local[12]
+| Run Spark locally with 12 threads
 |-
-| numFeature
-| 52532
-| The data dimensional of the input data
+| --executor-memory
+| 30g
+| Amount of memory to use for the executor processes
 |-
-| lrN
-| 100
-| The maximum number of iterations in model training
+| --driver-memory
+| 8g
+| Amount of memory to use for the driver processes
 |-
 |}
 
