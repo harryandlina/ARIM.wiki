@@ -33,13 +33,19 @@ We take the **regression** application as example to explain Step 3 to 5. The ru
 For the **SVM** and **k-means** applications, the corresponding running scripts can be downloads from: https://github.com/harryandlina/AccurateML/tree/master/scripts
 
 ## Step 4. Download the input data sets
-Download the input data sets, e.g. the Greenhouse Gas Observing (GHG) Network Data Set in [wiki](https://github.com/harryandlina/AccurateML/wiki) for the **regression** application.
+Download the input data sets, e.g. the Greenhouse Gas Observing (GHG) Network Data Set from [the project homepage](https://github.com/harryandlina/AccurateML/wiki#download) for the **regression** application.
 
 Upload the training and test sets into HDFS, e.g. <code>hdfs:/GHG.test</code> and <code>hdfs:/GHG.train</code> 
 
-For the **SVM** and **k-means** applications, the example data sets can also be downloaded in [wiki](https://github.com/harryandlina/AccurateML/wiki).
+For the **SVM** and **k-means** applications, the example data sets can also be downloaded from [the project homepage](https://github.com/harryandlina/AccurateML/wiki#download).
 
 ## Step 5. Run the workload
-<pre>  ./Sampling.sh</pre>
+1. The sampling based approximate approach:
+<pre>./Sampling.sh</pre>
+
+2. The approach based on ranking all the original data points according to their correlations to model accuracy: <pre>RankingWithOriginalDataPoints.sh</pre>
+ 
+3. The AccurateML approach: 
+<pre>AccurateML.sh</pre>
 
 _Please note that both the AccurateML.tar and the running script are in the same fold._
