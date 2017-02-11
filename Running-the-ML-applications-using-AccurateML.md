@@ -41,11 +41,15 @@ For the **SVM** and **k-means** applications, the example data sets can also be 
 
 ## Step 5. Run the workload
 1. The sampling based approximate approach:
-<pre>./Sampling.sh</pre>
 
-2. The approach based on ranking all the original data points according to their correlations to model accuracy: <pre>./RankingWithOriginalDataPoints.sh</pre>
+<pre>  $ ./Sampling.sh</pre>
+
+2. The approach based on ranking all the original data points according to their correlations to model accuracy: 
+
+<pre>  $ ./RankingWithOriginalDataPoints.sh</pre>
  
 3. The AccurateML approach: 
-<pre>./AccurateML.sh</pre>
+
+<pre>  $ ./AccurateML.sh</pre>
 
 _Please note that both the AccurateML.tar and the running script are in the same fold._
