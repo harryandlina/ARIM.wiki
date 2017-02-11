@@ -1,6 +1,7 @@
 # Setting up Spark
-Installation and Configuration of Software 
-## 1 Setting up Hadoop 
+Installation and Configuration of the Spark software stack.
+ 
+## 1. Setting up Hadoop 
 ### Prerequisites   
 Java JDK: version 1.8 or later  
  Hadoop: we recommend version 2.7.3, which was used and tested in our environment. 
@@ -44,7 +45,7 @@ export HADOOP_HOME=your_hadoop_home_path
 ### Stop Hadoop     
 `$ ./sbin/stop-all.sh` 
 
-## Setting up Spark
+## 2. Setting up Spark
 
 ### Prerequisites 
 Java JDK: version 1.8 or later  
@@ -68,7 +69,7 @@ export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME
 export PATH = $PATH:$SPARK_HOME/bin  
 `$ source /etc/profile`  
   
-## Setting up Redis
+## 3. Setting up Redis
 ### Download Redis
 Download [[redis-3.2.3](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/redis.tar.gz)](/)  
 
