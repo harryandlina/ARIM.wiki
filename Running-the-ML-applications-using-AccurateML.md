@@ -17,7 +17,7 @@ This page introduces how to run the three approaches of AccurateML on three appl
 * Redis
 
 ## Step 2. Get the software package
-Download the AccurateML software package from [[wiki]]
+Download the AccurateML software package [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/AccurateML.tar)]
 
 Decompress the package
 <pre>  $ tar -xvf AccurateML.tar
