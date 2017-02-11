@@ -4,8 +4,10 @@ Installation and Configuration of Software
 ### Prerequisites   
 Java JDK: version 1.8 or later  
  Hadoop: we recommend version 2.7.3, which was used and tested in our environment. 
+
 ### Download Hadoop 
 Download [[hadoop-2.7.3.tar.gz](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/hadoop-2.7.3.tar.gz)](／)
+
 ### Configure Hadoop 
 1. Decompress the Hadoop package.   
 `$ tar -zxvf hadoop-2.7.3.tar.gz`   
@@ -29,38 +31,46 @@ In hdfs-site.xml:, Add:
 3. Start Hadoop:    
 `$ ./sbin/start-all.sh `
 
-## Make sure Hadoop is running  
+### Make sure Hadoop is running  
 `$ jps `  
 
 Note: You will see SecondaryNameNode, Namenode and DataNode are running 
 
-## Add Hadoop path to /etc/profile    
+### Add Hadoop path to /etc/profile    
 In /etc/profile, Add:    
 export HADOOP_HOME=your_hadoop_home_path    
 `$ source /etc/profile `   
 
-## Stop Hadoop     
+### Stop Hadoop     
 `$ ./sbin/stop-all.sh` 
 
-## 2 Setting up Spark
-1. Prerequisites 
+## Setting up Spark
+
+### Prerequisites 
 Java JDK: version 1.8 or later  
 Scala: version 2.11.7 or later   
 Hadoop: version 2.7.3 
-2. Download Spark 
+
+### Download Spark 
 Download [[spark-2.0.0-bin-hadoop2.7.tar](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/spark-2.0.0-bin-hadoop2.7.tar)](/)
-3. Configure Spark Decompress the Spark package. $ tar spark-2.0.0-bin-hadoop2.7.tar 
-Edit the configuration file:   
+
+### Configure Spark
+
+1. Decompress the Spark package. $ tar spark-2.0.0-bin-hadoop2.7.tar 
+
+2. Edit the configuration file:   
 In ./conf/spark-env.sh , Add:  
  export SPARK_DIST_CLASSPATH=$(hadoop classpath)  
- Add the Spark home path to the environment variable of the system.   
+ 
+3. Add the Spark home path to the environment variable of the system.   
 In /etc/profile , Add:   
 export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME  
 export PATH = $PATH:$SPARK_HOME/bin  
 `$ source /etc/profile`  
   
-## 3 Setting up Redis
-1. Download Redis
+## Setting up Redis
+### Download Redis
 Download [[redis-3.2.3](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/redis.tar.gz)](/)  
-2. Startup Redis  
+
+### Startup Redis  
 `$ ./src/redis-server `
