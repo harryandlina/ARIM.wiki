@@ -1,4 +1,4 @@
-This page first explains the general parameters for Spark and ML applications, and then introduces the specific parameters for the three ML applications: Regression, SVM, and k-means. For each application, the three approaches are considered:
+This page first explains the general parameters for Spark and ML applications, and then introduces the specific parameters for the three ML applications: Regression, SVM, and k-means. For each application, the three approaches are provided:
 
 1. The sampling based approximate approach 
 
@@ -25,9 +25,13 @@ This page first explains the general parameters for Spark and ML applications, a
 | 8g
 | Amount of memory to use for the driver processes
 |-
+| minPartN
+| 1
+| The minimal number of partitions for the input data
+|-
 |}
 
-== All ML applications ==
+== Parameters for all ML applications ==
 {| border="1" cellpadding="20" cellspacing="0"
 |-
 |'''Parameter Name'''
@@ -39,12 +43,28 @@ This page first explains the general parameters for Spark and ML applications, a
 | initial weight value. if set to be -1, initial weights will be read from “wPath”
 |-
 | numFeature
-| 52532
+| 1000
 | The data dimensional of the input data
 |-
 | lrN
 | 100
 | The maximum number of iterations in model training
+|-
+| dataPath
+| "hdfs:/rcv1.train"
+| The path of input data set (or the training set for supervised learning algorithms)
+|-
+| testPath
+| "hdfs:/rcv1.test"
+| The path of test set (for supervised learning algorithms)
+|-
+| test100
+| "1,10,100"
+| The percentages of input data (e.g. 1%, 10%, and 100% in default parameter values) that will used in model training
+|-
+| wPath
+| "results.txt"
+| The file that contains the output of running applications
 |-
 |}
 
