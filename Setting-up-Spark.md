@@ -62,7 +62,6 @@ Download [[spark-2.0.0-bin-hadoop2.7.tar](http://prof.ict.ac.cn/BigDataBench/wp-
 2. Edit the configuration file:   
 In ./conf/spark-env.sh , Add:  
  export SPARK_DIST_CLASSPATH=$(hadoop classpath)  
- 
 3. Add the Spark home path to the environment variable of the system.   
 In /etc/profile , Add:   
 export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME  
