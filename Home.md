@@ -36,7 +36,7 @@ AccurateML is implemented in Scala and it current supports three popular machine
 
 [Running the ML applications using AccurateML](https://github.com/harryandlina/AccurateML/wiki/Running-the-ML-applications-using-AccurateML) 
 
-[The configurable parameters in running](https://github.com/harryandlina/AccurateML/wiki/The-configurable-parameters-in-running)
+[Configuring AccurateML](https://github.com/harryandlina/AccurateML/wiki/Configuring-AccurateML)
 
 ## License
 AccurateML is available for researchers interested in machine learning on Spark. The project is open-source under the Apache License, Version 2.0. Please use all files in compliance with the License. Software developed externally (not by AccurateML group)
