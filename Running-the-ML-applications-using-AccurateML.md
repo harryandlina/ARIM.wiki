@@ -33,9 +33,11 @@ We take the **regression** application as example to explain Step 3 to 5. The ru
 For the **SVM** and **k-means** applications, the corresponding running scripts can be downloads from: https://github.com/harryandlina/AccurateML/tree/master/scripts
 
 ## Step 4. Download the input data sets
-Download the input data sets, e.g. the Greenhouse Gas Observing (GHG) Network Data Set in [wiki] for the **regression** application.
+Download the input data sets, e.g. the Greenhouse Gas Observing (GHG) Network Data Set in [[wiki]] for the **regression** application.
 
 Upload the training and test sets into HDFS, e.g. <code>hdfs:/GHG.test</code> and <code>hdfs:/GHG.train</code> 
+
+For the **SVM** and **k-means** applications, the example data sets can also be downloaded from [[wiki]].
 
 ## Step 5. Run the workload
 <pre>  ./Sampling.sh</pre>
