@@ -1,0 +1,82 @@
+This page first explains the general parameters for Spark and ML applications, and then introduces the specific parameters for the three ML applications: Regression, SVM, and k-means. For each application, the three approaches are considered:
+
+1. The sampling based approximate approach 
+2. The approach based on ranking all the original data points according to their correlations to model accuracy 
+3. The AccurateML approach
+
+== Spark Settings==
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|'''Parameter Name'''
+|'''Default value'''
+|'''Meaning'''
+|- 
+| initW
+| -1
+| initial weight value. if set to be -1, initial weights will be read from “wPath”
+|-
+| numFeature
+| 52532
+| The data dimensional of the input data
+|-
+| lrN
+| 100
+| The maximum number of iterations in model training
+|-
+|}
+
+== All ML applications ==
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|'''Parameter Name'''
+|'''Default value'''
+|'''Meaning'''
+|- 
+| initW
+| -1
+| initial weight value. if set to be -1, initial weights will be read from “wPath”
+|-
+| numFeature
+| 52532
+| The data dimensional of the input data
+|-
+| lrN
+| 100
+| The maximum number of iterations in model training
+|-
+|}
+
+== Regression ==
+=== All the three approaches ===
+
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|'''Parameter Name'''
+|'''Default value'''
+|'''Meaning'''
+|- 
+| initW
+| -1
+| initial weight value. if set to be -1, initial weights will be read from “wPath”
+|-
+| step
+| 0.001
+| Step size of thr training algorithm
+|- 
+| hiddenN
+| 5
+| The number of hidden nodes in the single layer neural network
+|- 
+|}
+
+=== The AccurateML approach ===
+
+== SVM ==
+=== All the three approaches ===
+
+=== The AccurateML approach ===
+
+== k-means ==
+=== All the three approaches ===
+
+=== The AccurateML approach ===
