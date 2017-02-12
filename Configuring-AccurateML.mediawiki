@@ -59,8 +59,8 @@ All the parameters are available in running scripts: https://github.com/harryand
 | The path of test set (for supervised learning algorithms)
 |-
 | test100
-| "1,10,100"
-| The percentages of input data (e.g. 1%, 10%, and 100% in default parameter values) that will used in model training
+| "1,2,3,4,5"
+| The percentages of input data (e.g. 1%, 2%, 3%, 4%, and 5% in default parameter values) that will used in model training
 |-
 | wPath
 | "results.txt"
