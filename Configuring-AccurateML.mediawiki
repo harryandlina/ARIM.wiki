@@ -40,12 +40,16 @@ All the parameters are available in running scripts: https://github.com/harryand
 |-
 | initW
 | -1
-| initial weight value. if set to be -1, initial weights will be read from “wPath”
+| Initial values of weight (model parameter). if set to be -1, initial weights will be read from “wPath”
 |-
 | numFeature
 | 1000
 | The data dimensional of the input data
 |-
+| isSparse
+| "false"
+| The data set is sparse ("true") or dense ("false")
+|- 
 | lrN
 | 100
 | The maximum number of iterations in model training
@@ -109,10 +113,6 @@ All the parameters are available in running scripts: https://github.com/harryand
 | hiddenN
 | 5
 | The number of hidden nodes in the single layer neural network
-|- 
-| isSparse
-| "false"
-| The data set is sparse ("true") or dense ("false")
 |- 
 |}
 
