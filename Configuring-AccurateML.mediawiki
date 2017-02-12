@@ -1,4 +1,6 @@
-This page first explains the general parameters for Spark and ML applications, and then introduces the specific parameters for the AccurateML approach and ML applications.
+This page first explains the general parameters for Spark and ML applications, and then introduces the specific parameters for the AccurateML approach and ML applications. 
+
+All the parameters are available in running scripts: https://github.com/harryandlina/AccurateML/tree/master/scripts
 
 == Spark Settings==
 {| border="1" cellpadding="20" cellspacing="0"
