@@ -15,7 +15,7 @@ All the parameters are available in running scripts: https://github.com/harryand
 |-
 | --executor-memory
 | 30g
-| Amount of memory to use for the executor processes
+| Amount of memory to use for per executor process
 |-
 | --driver-memory
 | 8g
@@ -44,7 +44,7 @@ All the parameters are available in running scripts: https://github.com/harryand
 |-
 | isSparse
 | "false"
-| The data set is sparse ("true") or dense ("false")
+| The input data set is sparse ("true") or dense ("false")
 |- 
 | lrN
 | 100
