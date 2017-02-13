@@ -40,6 +40,7 @@ Note: You will see SecondaryNameNode, Namenode and DataNode are running
 ### Add Hadoop path to /etc/profile    
 In /etc/profile, Add:    
 export HADOOP_HOME=your_hadoop_home_path    
+
 `$ source /etc/profile `   
 
 ### Stop Hadoop     
@@ -65,7 +66,7 @@ In ./conf/spark-env.sh , Add:
 3. Add the Spark home path to the environment variable of the system.   
 In /etc/profile , Add:   
 export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME  
-export PATH = $PATH:$SPARK_HOME/bin  
+export PATH = $PATH:$SPARK_HOME/bin 
 `$ source /etc/profile`  
   
 ## 3. Setting up Redis
