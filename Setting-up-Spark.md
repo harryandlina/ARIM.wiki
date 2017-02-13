@@ -64,15 +64,16 @@ Hadoop: version 2.7.3
 `  $ tar spark-2.0.0-bin-hadoop2.7.tar`
 
 2. Edit the configuration file:   
-In _./conf/spark-env.sh_ , Add:  
+In _./conf/spark-env.sh_ , add:  
 ` export SPARK_DIST_CLASSPATH=$(hadoop classpath)`
 
 3. Add the Spark home path to the environment variable of the system.   
-In _/etc/profile_ , Add:   
+In _/etc/profile_ , add:   
 `export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME  
 export PATH = $PATH:$SPARK_HOME/bin`
 
 Then,
+
 `$ source /etc/profile`  
   
 ## 3. Setting up Redis
