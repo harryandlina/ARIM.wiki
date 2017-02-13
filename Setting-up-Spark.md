@@ -17,12 +17,13 @@ Java JDK: version 1.8 or later
 `$ cd hadoop-1.2.1/conf`  
 
 3. In hadoop-env.sh, Add:   
-_export JAVA_HOME=/path/to/java_home_
+`export JAVA_HOME=/path/to/java_home`
 
-4.  In core-site.xml:, Add:  
+4.  In _core-site.xml_, Add:  
 ` <configuration> <property> <name>fs.default.name</name> <value>hdfs://master_node_hostname:9100</value></property>`
 `<property> <name>fs.defaultFS</name><value>hdfs://localhost:9000</value></property> </configuration>`  
-In hdfs-site.xml:, Add:  
+
+In _hdfs-site.xml_, Add:  
  `<configuration> <property> <name>dfs.namenode.name.dir</name><value>/path/to/store/metadata</value><description></description></property> <property> <name>dfs.datanode.data.dir</name><value>/path/to/store/hdfs_data</value><description></description> </property> <property> <name>dfs.replication</name><value>replication_num</value> </property> </configuration>`  
 
 ### Start Hadoop  
