@@ -16,14 +16,14 @@ Java JDK: version 1.8 or later
 2. Edit the configuration file:   
 `$ cd hadoop-1.2.1/conf`  
 
-3. In hadoop-env.sh, Add:   
+3. In _hadoop-env.sh_, Add:   
 `export JAVA_HOME=/path/to/java_home`
 
 4.  In _core-site.xml_, Add:  
 ` <configuration> <property> <name>fs.default.name</name> <value>hdfs://master_node_hostname:9100</value></property>`
 `<property> <name>fs.defaultFS</name><value>hdfs://localhost:9000</value></property> </configuration>`  
 
-In _hdfs-site.xml_, Add:  
+5. In _hdfs-site.xml_, Add:  
  `<configuration> <property> <name>dfs.namenode.name.dir</name><value>/path/to/store/metadata</value><description></description></property> <property> <name>dfs.datanode.data.dir</name><value>/path/to/store/hdfs_data</value><description></description> </property> <property> <name>dfs.replication</name><value>replication_num</value> </property> </configuration>`  
 
 ### Start Hadoop  
@@ -31,16 +31,16 @@ In _hdfs-site.xml_, Add:
 `$ ./bin/hdfs namenode -format`  
 
 3. Start Hadoop:    
-`$ ./sbin/start-all.sh `
+`$ ./sbin/start-all.sh`
 
 ### Make sure Hadoop is running  
 `$ jps `  
 
-Note: You will see SecondaryNameNode, Namenode and DataNode are running 
+Note: You will see _SecondaryNameNode_, _Namenode_ and _DataNode_ are running 
 
 ### Add Hadoop path to /etc/profile    
-In /etc/profile, Add:    
-export HADOOP_HOME=your_hadoop_home_path    
+In _/etc/profile_, Add:    
+`export HADOOP_HOME=your_hadoop_home_path`   
 
 `$ source /etc/profile `   
 
