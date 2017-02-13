@@ -17,7 +17,7 @@ Java JDK: version 1.8 or later
 `$ cd hadoop-1.2.1/conf`  
 
 3. In hadoop-env.sh, Add:   
-_export JAVA_HOME=/path/to/java_home  _
+_export JAVA_HOME=/path/to/java_home_
 
 4.  In core-site.xml:, Add:  
 ` <configuration> <property> <name>fs.default.name</name> <value>hdfs://master_node_hostname:9100</value></property>`
