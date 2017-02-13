@@ -7,7 +7,7 @@ Java JDK: version 1.8 or later
  Hadoop: we recommend version 2.7.3, which was used and tested in our environment. 
 
 ### Download Hadoop 
-Download [[hadoop-2.7.3.tar.gz](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/hadoop-2.7.3.tar.gz)](／)
+[[hadoop-2.7.3.tar.gz](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/hadoop-2.7.3.tar.gz)](／)
 
 ### Configure Hadoop 
 1. Decompress the Hadoop package.   
@@ -17,7 +17,7 @@ Download [[hadoop-2.7.3.tar.gz](http://prof.ict.ac.cn/BigDataBench/wp-content/up
 `$ cd hadoop-1.2.1/conf`  
 
 3. In hadoop-env.sh, Add:   
-export JAVA_HOME=/path/to/java_home  
+_export JAVA_HOME=/path/to/java_home  _
 
 4.  In core-site.xml:, Add:  
 ` <configuration> <property> <name>fs.default.name</name> <value>hdfs://master_node_hostname:9100</value></property>`
