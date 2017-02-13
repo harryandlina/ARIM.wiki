@@ -42,6 +42,7 @@ Note: You will see _SecondaryNameNode_, _Namenode_ and _DataNode_ are running
 In _/etc/profile_, Add:    
 `export HADOOP_HOME=your_hadoop_home_path`   
 
+Then,
 `$ source /etc/profile `   
 
 ### Stop Hadoop     
@@ -55,24 +56,28 @@ Scala: version 2.11.7 or later 
 Hadoop: version 2.7.3 
 
 ### Download Spark 
-Download [[spark-2.0.0-bin-hadoop2.7.tar](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/spark-2.0.0-bin-hadoop2.7.tar)](/)
+[[spark-2.0.0-bin-hadoop2.7.tar](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/spark-2.0.0-bin-hadoop2.7.tar)](/)
 
 ### Configure Spark
 
-1. Decompress the Spark package. $ tar spark-2.0.0-bin-hadoop2.7.tar 
+1. Decompress the Spark package.
+`  $ tar spark-2.0.0-bin-hadoop2.7.tar`
 
 2. Edit the configuration file:   
-In ./conf/spark-env.sh , Add:  
- export SPARK_DIST_CLASSPATH=$(hadoop classpath)  
+In _./conf/spark-env.sh_ , Add:  
+` export SPARK_DIST_CLASSPATH=$(hadoop classpath)`
+
 3. Add the Spark home path to the environment variable of the system.   
-In /etc/profile , Add:   
-export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME  
-export PATH = $PATH:$SPARK_HOME/bin 
+In _/etc/profile_ , Add:   
+`export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME  
+export PATH = $PATH:$SPARK_HOME/bin`
+
+Then,
 `$ source /etc/profile`  
   
 ## 3. Setting up Redis
 ### Download Redis
-Download [[redis-3.2.3](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/redis.tar.gz)](/)  
+[[redis-3.2.3](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/redis.tar.gz)](/)  
 
 ### Startup Redis  
 `$ ./src/redis-server `
