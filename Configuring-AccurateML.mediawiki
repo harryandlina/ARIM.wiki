@@ -34,10 +34,6 @@ All the parameters are available in running scripts: https://github.com/harryand
 |'''Default value'''
 |'''Meaning'''
 |-
-| doGradient
-| "false" 
-| Use the sampling-based approximate approach ("false") or the approach based on ranking all the original data points according to their correlations to model accuracy ("true") 
-|-
 | initW
 | -1
 | Initial values of weight (model parameter). if set to be -1, initial weights will be read from “wPath”
@@ -104,7 +100,7 @@ All the parameters are available in running scripts: https://github.com/harryand
 |- 
 | initW
 | -1
-| initial weight value. if set to be -1, initial weights will be read from “wPath”
+| Initial weight value. if set to be -1, initial weights will be read from “wPath”
 |-
 | step
 | 0.001
@@ -132,4 +128,22 @@ All the parameters are available in running scripts: https://github.com/harryand
 | "DSA/part-00000"
 | The path of the initial k cluster centers.
 |- 
+| doGradient
+| "false" 
+| Use the sampling-based approximate approach ("false") or the approach based on ranking all the original data points according to their correlations to model accuracy ("true") 
+|-
+|}
+
+== SVM == 
+
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|'''Parameter Name'''
+|'''Default value'''
+|'''Meaning'''
+|- 
+| regP
+| 1000
+| The number of inner loop to train SMO
+|-
 |}
