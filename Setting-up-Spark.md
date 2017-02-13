@@ -42,7 +42,6 @@ Note: You will see _SecondaryNameNode_, _Namenode_ and _DataNode_ are running
 In _/etc/profile_, Add:    
 `export HADOOP_HOME=your_hadoop_home_path`   
 
-Then,
 `$ source /etc/profile `   
 
 ### Stop Hadoop     
@@ -71,8 +70,6 @@ In _./conf/spark-env.sh_ , add:
 In _/etc/profile_ , add:   
 `export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME  
 export PATH = $PATH:$SPARK_HOME/bin`
-
-Then,
 
 `$ source /etc/profile`  
   
