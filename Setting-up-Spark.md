@@ -39,10 +39,10 @@ Java JDK: version 1.8 or later
 Note: You will see _SecondaryNameNode_, _Namenode_ and _DataNode_ are running 
 
 ### Add Hadoop path to /etc/profile    
-In _/etc/profile_, Add:    
+1. In _/etc/profile_, add:    
 `export HADOOP_HOME=your_hadoop_home_path`   
 
-`$ source /etc/profile `   
+2. `$ source /etc/profile `   
 
 ### Stop Hadoop     
 `$ ./sbin/stop-all.sh` 
@@ -71,7 +71,7 @@ In _/etc/profile_ , add:
 `export SPARK_HOME=/path/to/spark export PATH=$PATH:$SPARK_HOME  
 export PATH = $PATH:$SPARK_HOME/bin`
 
-`$ source /etc/profile`  
+4. `$ source /etc/profile`  
   
 ## 3. Setting up Redis
 ### Download Redis
