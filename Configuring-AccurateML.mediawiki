@@ -34,13 +34,9 @@ All the parameters are available in running scripts: https://github.com/harryand
 |'''Default value'''
 |'''Meaning'''
 |-
-| initW
-| -1
-| Initial values of weight (model parameter). if set to be -1, initial weights will be read from “wPath”
-|-
 | numFeature
 | 1000
-| The data dimensional of the input data
+| The data dimensionality of input data
 |-
 | isSparse
 | "false"
@@ -97,10 +93,10 @@ All the parameters are available in running scripts: https://github.com/harryand
 |'''Parameter Name'''
 |'''Default value'''
 |'''Meaning'''
-|- 
+|-
 | initW
 | -1
-| Initial weight value. if set to be -1, initial weights will be read from “wPath”
+| Initial values of weight (model parameter). if set to be -1, initial weights will be read from “wPath”
 |-
 | step
 | 0.001
