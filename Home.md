@@ -18,7 +18,7 @@ The following Figure shows an example of applying AccurateML with two _component
 AccurateML is implemented in Scala and it current supports three popular machine learning applications on Spark:
 
 1. Neural network based non-linear regression [[source](http://www.nodalpoint.com/nonlinear-regression-using-spark-part-1-nonlinear-models/)]
-2. sequential minimal optimization (SMO) based support vector machine (SVM) classifier
+2. Sequential minimal optimization (SMO) based support vector machine (SVM) classifier [[source](https://github.com/harryandlina/AccurateML/tree/master/project/svm/shun)]
 3. k-means clustering [[source](http://spark.apache.org/docs/latest/ml-clustering.html#k-means)]
 
 ## Download 
