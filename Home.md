@@ -51,6 +51,6 @@ AccurateML is available for researchers interested in machine learning on Spark.
 ## Acknowledgements
 We thank the our collaborator [Costas Voglis](https://scholar.google.com/citations?user=a9W0EPUAAAAJ&hl=en&oi=ao), data scientist at [Nodalpoint LTD](http://www.nodalpoint.com/), Greece; and our industry partners: the system experts at Huawei Technologies Co. LTD, China for their support and comments on the AccurateML.
 
-We also thank all the members (Fan Zhang, Yishun Dou, Fengming Ge, Siguang Huang, Zan Zong, and Jianfeng Zhan) at ICT, Chinese Academy of Sciences for contributing the improvements.
+We also thank all the members (Fan Zhang, Yishun Dou, Fengming Ge, Siguang Huang, Zan Zong, Xin Chen, Zihan Jiang, and Jianfeng Zhan) at ICT, Chinese Academy of Sciences for contributing the improvements.
 
 Contacter: Rui Han (hanrui@ict.ac.cn), Fan Zhang (zhangfan@ict.ac.cn)
