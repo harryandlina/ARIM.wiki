@@ -17,27 +17,27 @@ This page introduces how to run the three approaches of AccurateML on three appl
 * Redis
 
 ## Step 2. Get the software package
-Download the AccurateML software package [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/AccurateML.tar)]
+Download the ARIM software package [[Executable jar file](https://pan.baidu.com/s/1gfELhMr)]
 
 Decompress the package
-<pre>  $ tar -xvf AccurateML.tar
+<pre>  $ tar -xvf ARIM.tar
 </pre>
 
 ## Step 3. Download the running scripts
 We take the **regression** application as example to explain Step 3 to 5. The running of the other applications can be conducted in a similar way.
 
-1. The sampling based approximate approach: [Sampling.sh](https://github.com/harryandlina/AccurateML/blob/master/scripts/regression/GHG/Sampling.sh)  
-2. The approach based on ranking all the original data points according to their correlations to model accuracy: [RankingWithOriginalDataPoints.sh](https://github.com/harryandlina/AccurateML/blob/master/scripts/regression/GHG/RankingWithOriginalDataPoints.sh)  
-3. The AccurateML approach: [AccurateML.sh](https://github.com/harryandlina/AccurateML/blob/master/scripts/regression/GHG/AccurateML.sh) 
+1. The sampling based approximate approach: [Sampling.sh](https://github.com/harryandlina/ARIM/blob/master/scripts/regression/GHG/Sampling.sh)  
+2. The approach based on ranking all the original data points according to their correlations to model accuracy: [RankingWithOriginalDataPoints.sh](https://github.com/harryandlina/ARIM/blob/master/scripts/regression/GHG/RankingWithOriginalDataPoints.sh)  
+3. The ARIM approach: [AccurateML.sh](https://github.com/harryandlina/ARIM/blob/master/scripts/regression/GHG/AccurateML.sh) 
 
-For the **SVM** and **k-means** applications, the corresponding running scripts can be downloads from: https://github.com/harryandlina/AccurateML/tree/master/scripts
+For the **SVM** and **k-means** applications, the corresponding running scripts can be downloads from: https://github.com/harryandlina/ARIM/tree/master/scripts
 
 ## Step 4. Download the input data sets
 Download the input data sets, e.g. the Greenhouse Gas Observing (GHG) Network Data Set from [the project homepage](https://github.com/harryandlina/AccurateML/wiki#download) for the **regression** application.
 
 Upload the training and test sets into HDFS, e.g. <code>hdfs:/GHG.test</code> and <code>hdfs:/GHG.train</code> 
 
-For the **SVM** and **k-means** applications, the example data sets can also be downloaded from [the project homepage](https://github.com/harryandlina/AccurateML/wiki#download).
+For the **SVM** and **k-means** applications, the example data sets can also be downloaded from [the project homepage](https://github.com/harryandlina/ARIM/wiki#download).
 
 ## Step 5. Run the workload
 1. The sampling based approximate approach:
@@ -48,7 +48,7 @@ For the **SVM** and **k-means** applications, the example data sets can also be 
 
 <pre>  $ ./RankingWithOriginalDataPoints.sh</pre>
  
-3. The AccurateML approach: 
+3. The ARIM approach: 
 
 <pre>  $ ./AccurateML.sh</pre>
 
