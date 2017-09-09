@@ -1,4 +1,4 @@
-# AccurateML
+# ARIM
 ## Fast and Accurate Iterative-convergent ML on Spark
 ## Overview 
 In the era of Big Data, fast and accurate machine learning tasks are needed is necessary in many practical scenarios:
@@ -9,20 +9,20 @@ In the era of Big Data, fast and accurate machine learning tasks are needed is n
 4. Object recognition in video streams, online classifier training is needed for real-time visual tracking;
 5. Data visualization requires fast clustering of time series data.
 
-However, the model training process can be very computational expensive and long due to the _massive instance_ and _high dimensionality_ of the input data. AccurateML is developed to address the challenge of fast model training using small proportions of input data, while still maintaining small model accuracy deterioration. The basic idea of AccurateML is to quickly identify the most accuracy-related parts of input data and then use these parts in model training.
+However, the model training process can be very computational expensive and long due to the _massive instance_ and _high dimensionality_ of the input data. ARIM is developed to address the challenge of fast model training using small proportions of input data, while still maintaining small model accuracy deterioration. The basic idea of ARIM is to quickly identify the most accuracy-related parts of input data and then use these parts in model training.
 
-The following Figure shows an example of applying AccurateML with two _components_. The _similarity-preserving data aggregation_ component first transforms the 5-dimensional input data into a 1-dimensional reduced data set. It then divides the six data points into two parts, and generates two aggregated data points ad^(1) and ad^(2). Using the _Accuracy-aware process_ component, part 1 and 2 are ranked according to the correlations of ad^(1) and ad^(2). Suppose part 2 is ranked first, the original data points in this part (that is, d^(4) to d^(6)) are processed because they are expected to have higher correlations to result accuracy.
+The following Figure shows an example of applying ARIM with two _components_. The _similarity-preserving data aggregation_ component first transforms the 5-dimensional input data into a 1-dimensional reduced data set. It then divides the six data points into two parts, and generates two aggregated data points ad^(1) and ad^(2). Using the _Accuracy-aware process_ component, part 1 and 2 are ranked according to the correlations of ad^(1) and ad^(2). Suppose part 2 is ranked first, the original data points in this part (that is, d^(4) to d^(6)) are processed because they are expected to have higher correlations to result accuracy.
 
-![An example process of using AccurateML](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/ExampleAccurateML.jpg)
+![An example process of using ARIM](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/ExampleAccurateML.jpg)
 
-AccurateML is implemented in Scala and it current supports three popular machine learning applications on Spark:
+ARIM is implemented in Scala and it current supports three popular machine learning applications on Spark:
 
 1. Neural network based non-linear regression [[source](http://www.nodalpoint.com/nonlinear-regression-using-spark-part-1-nonlinear-models/)]
-2. Sequential minimal optimization (SMO) based support vector machine (SVM) classifier [[source](https://github.com/harryandlina/AccurateML/tree/master/project/svm/shun)]
+2. Sequential minimal optimization (SMO) based support vector machine (SVM) classifier [[source](https://github.com/harryandlina/ARIM/tree/master/project/svm/shun)]
 3. k-means clustering [[source](http://spark.apache.org/docs/latest/ml-clustering.html#k-means)]
 
 ## Download 
-**AccurateML Software package** [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/AccurateML.tar)]
+**ARIM Software package** [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/ARIM.tar)]
 
 **Datasets**
 
@@ -31,15 +31,15 @@ AccurateML is implemented in Scala and it current supports three popular machine
 3.  k-means dataset (Dense): _Daily and Sports Activities (DSA) Data Set_ [[Source](https://archive.ics.uci.edu/ml/datasets/Daily+and+Sports+Activities)], [[File](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/DSA.tar.gz)]
 4.  k-means dataset (Sparse): _Enron Data Set_ [[Source](http://archive.ics.uci.edu/ml/datasets/Bag+of+Words)], [[File](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/Enron.tar.gz)]
 
-## Using AccurateML
-[Setting up Spark](https://github.com/harryandlina/AccurateML/wiki/Setting-up-Spark)
+## Using ARIM
+[Setting up Spark](https://github.com/harryandlina/ARIM/wiki/Setting-up-Spark)
 
-[Running the ML applications using AccurateML](https://github.com/harryandlina/AccurateML/wiki/Running-the-ML-applications-using-AccurateML) 
+[Running the ML applications using ARIM](https://github.com/harryandlina/ARIM/wiki/Running-the-ML-applications-using-ARIM) 
 
-[Configuring AccurateML](https://github.com/harryandlina/AccurateML/wiki/Configuring-AccurateML)
+[Configuring ARIM](https://github.com/harryandlina/ARIM/wiki/Configuring-ARIM)
 
 ## License
-AccurateML is available for researchers interested in machine learning on Spark. The project is open-source under the Apache License, Version 2.0. Please use all files in compliance with the License. Software developed externally (not by AccurateML group)
+ARIM is available for researchers interested in machine learning on Spark. The project is open-source under the Apache License, Version 2.0. Please use all files in compliance with the License. Software developed externally (not by ARIM group)
 
 * Spark: http://spark.incubator.apache.org/
 * Hadoop: http://www.apache.org/licenses/LICENSE-2.0
@@ -49,7 +49,7 @@ AccurateML is available for researchers interested in machine learning on Spark.
 * UCI machine learning repository: https://archive.ics.uci.edu/ml/datasets.html
 
 ## Acknowledgements
-We thank the our collaborator [Costas Voglis](https://scholar.google.com/citations?user=a9W0EPUAAAAJ&hl=en&oi=ao), data scientist at [Nodalpoint LTD](http://www.nodalpoint.com/), Greece; and our industry partners: the system experts at Huawei Technologies Co. LTD, China for their support and comments on the AccurateML.
+We thank the our collaborator [Costas Voglis](https://scholar.google.com/citations?user=a9W0EPUAAAAJ&hl=en&oi=ao), data scientist at [Nodalpoint LTD](http://www.nodalpoint.com/), Greece; and our industry partners: the system experts at Huawei Technologies Co. LTD, China for their support and comments on the ARIM.
 
 We also thank all the members (Fan Zhang, Yishun Dou, Fengming Ge, Siguang Huang, Zan Zong, Xin Chen, Zihan Jiang, and Jianfeng Zhan) at ICT, Chinese Academy of Sciences for contributing the improvements.
 
