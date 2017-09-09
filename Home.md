@@ -22,7 +22,7 @@ ARIM is implemented in Scala and it current supports three popular machine learn
 3. k-means clustering [[source](http://spark.apache.org/docs/latest/ml-clustering.html#k-means)]
 
 ## Download 
-**ARIM Software package** [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/ARIM.tar)]
+**ARIM Software package** [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/AccurateML.tar)]
 
 **Datasets**
 
