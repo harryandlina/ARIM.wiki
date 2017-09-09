@@ -1,5 +1,5 @@
 # ARIM
-## Fast and Accurate Iterative ML on Spark
+## Real-time and Accurate Iterative ML on Spark
 ## Overview 
 In the era of Big Data, fast and accurate machine learning tasks are needed is necessary in many practical scenarios:
 
@@ -7,11 +7,11 @@ In the era of Big Data, fast and accurate machine learning tasks are needed is n
 2. Astronomical observation, the image data is collected periodically (e.g. 10 minutes) and the classifier of the data should be constructed quickly to send out the detected new objects in real time;
 3. Recommendation systems, its factorization model should be re-created periodically and short re-creation period is crucial for better recommendation;
 4. Object recognition in video streams, online classifier training is needed for real-time visual tracking;
-5. Data visualization requires fast clustering of time series data.
+5. Topic detection in social media fast clustering of time series data.
 
-However, the model training process can be very computational expensive and long due to the _massive instance_ and _high dimensionality_ of the input data. ARIM is developed to address the challenge of fast model training using small proportions of input data, while still maintaining small model accuracy deterioration. The basic idea of ARIM is to quickly identify the most accuracy-related parts of input data and then use these parts in model training.
+However, the model training process can be very computational expensive and long due to the _massive instance_ of the input data. ARIM is developed to address the challenge of real-time model training using small proportions of input data, while still maintaining small model accuracy losses (compared to that of exact result produced using the entire input data). The basic idea of ARIM is to quickly identify the most accuracy-related parts of input data and then use these parts in model training.
 
-The following Figure shows an example of applying ARIM with two _components_. The _similarity-preserving data aggregation_ component first transforms the 5-dimensional input data into a 1-dimensional reduced data set. It then divides the six data points into two parts, and generates two aggregated data points ad^(1) and ad^(2). Using the _Accuracy-aware process_ component, part 1 and 2 are ranked according to the correlations of ad^(1) and ad^(2). Suppose part 2 is ranked first, the original data points in this part (that is, d^(4) to d^(6)) are processed because they are expected to have higher correlations to result accuracy.
+The following Figure shows an example of applying ARIM with two _components_. The _similarity-preserving data aggregation_ component first transforms the 5-dimensional input data into a 1-dimensional reduced data set. It then divides the six data points into two parts, and generates two aggregated data points ad^(1) and ad^(2). Using the _Accuracy-aware processing_ component, parts 1 and 2 are ranked according to the correlations of ad^(1) and ad^(2). Suppose part 2 is ranked first, the original data points in this part (that is, d^(4) to d^(6)) are processed because they are expected to have higher correlations to result accuracy.
 
 ![An example process of using ARIM](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/ExampleAccurateML.jpg)
 
