@@ -1,4 +1,4 @@
-This page introduces how to run the three approaches of AccurateML on three applications: regression, SVM classifier, and k-means clustering.
+This page introduces how to run the three approaches of ARIM on three applications: regression, SVM classifier, and k-means clustering.
 
 ## Step 1. Required Environment and Software Stacks
 **Recommended OS**: Centos 6.0 or later.
@@ -17,7 +17,7 @@ This page introduces how to run the three approaches of AccurateML on three appl
 * Redis
 
 ## Step 2. Get the software package
-Download the ARIM software package [[Executable jar file](https://pan.baidu.com/s/1gfELhMr)]
+Download the ARIM software package [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/AccurateML.tar)]
 
 Decompress the package
 <pre>  $ tar -xvf ARIM.tar
