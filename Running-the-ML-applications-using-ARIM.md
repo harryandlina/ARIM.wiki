@@ -20,7 +20,7 @@ This page introduces how to run the three approaches of ARIM on three applicatio
 Download the ARIM software package [[Executable jar file](http://prof.ict.ac.cn/BigDataBench/wp-content/uploads/2017/02/AccurateML.tar)]
 
 Decompress the package
-<pre>  $ tar -xvf ARIM.tar
+<pre>  $ tar -xvf AccurateML.tar
 </pre>
 
 ## Step 3. Download the running scripts
